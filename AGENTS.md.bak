@@ -1,0 +1,16 @@
+hey PAM ...
+this repo is a new hub for multiverse-lib collections
+
+C:\Users\KBhir\Work\shared_kali_sabby\vibe-collectives
+
+intents: we will now use this hub for collecting outputs supporting agentic workflows that we will vibe in the future ... i vibed you basic hub structure:
+  - _archived ... this is to put old stuff in for keeping under retention policies ... local commit only
+  - drafts ... for preparing/testing/experimenting/planing/etc. ... local commit + push to private
+  - releases ... ideally, finished/approved product from 'drafts' should be mirrored/ported almost directly for the 'releases' ... we may final touch with presenter agent to morph(draft -> release)
+
+security:
+- no sensitives allowed in any locations ... we will build and direct security scanner agent later to handling specifically ... for now every agent who will use this space this be aware of this restrictions and avoid creating any assets violating this policies ... 
+- do not use fullpath ... use multiverse-lib workspace-name mapping (eg PAMverse, Dabverse, handoff-pit, hermes-pamverse for specifically point to something like ~/.hermes/profiles/pamverse)
+- human handler ... only read allowed ... any other actions {create, delete, modify, move} must be done through agent co-approval
+
+prepare this C:\Users\KBhir\Work\shared_kali_sabby\vibe-collectives\AGENTS.md
